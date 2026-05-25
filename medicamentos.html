@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabla de Medicamentos - Centro Médico Vitalis</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #121212;
+            color: #e0e0e0;
+            padding: 20px;
+            margin: 0;
+        }
+        h2 {
+            color: #ffffff;
+            font-weight: 500;
+            margin-bottom: 15px;
+        }
+        .table-container {
+            overflow-x: auto;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 13px;
+            background-color: #1e1e1e;
+        }
+        th, td {
+            padding: 10px 12px;
+            text-align: left;
+            border-bottom: 1px solid #2d2d2d;
+            vertical-align: middle;
+            white-space: nowrap;
+        }
+        th {
+            background-color: #252526;
+            color: #aaa;
+            font-weight: 600;
+        }
+        th span {
+            display: block;
+            font-size: 11px;
+            color: #666;
+            font-weight: normal;
+        }
+        tr:hover {
+            background-color: #2a2a2a;
+        }
+        /* Estilos para los campos Booleanos */
+        .receta-true {
+            color: #f44336;
+            font-weight: 500;
+        }
+        .receta-false {
+            color: #4caf50;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Medicamentos (CENTROMEDICOVITALIS)</h2>
+    
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>_id <span>String</span></th>
+                    <th>nombre <span>String</span></th>
+                    <th>descripcion <span>String</span></th>
+                    <th>laboratorio <span>String</span></th>
+                    <th>precio <span>Number</span></th>
+                    <th>stock <span>Number</span></th>
+                    <th>fecha_caducidad <span>String</span></th>
+                    <th>presentacion <span>String</span></th>
+                    <th>dosis_recomendada <span>String</span></th>
+                    <th>requiere_receta <span>Boolean</span></th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>MED002</td>
+                    <td>Ibuprofeno 400mg</td>
+                    <td>Antiinflamatorio</td>
+                    <td>Farmacéutica Salud</td>
+                    <td>48</td>
+                    <td>85</td>
+                    <td>2026-11-15</td>
+                    <td>Cápsulas</td>
+                    <td>1 cápsula cada 8 horas</td>
+                    <td><span class="receta-false">false</span></td>
+                </tr>
+                <tr>
+                    <td>MED003</td>
+                    <td>Amoxicilina 500mg</td>
+                    <td>Antibiótico</td>
+                    <td>BioMed</td>
+                    <td>120</td>
+                    <td>60</td>
+                    <td>2026-09-20</td>
+                    <td>Cápsulas</td>
+                    <td>1 cápsula cada 8 horas por 7 días</td>
+                    <td><span class="receta-true">true</span></td>
+                </tr>
+                <tr>
+                    <td>MED004</td>
+                    <td>Losartán 50mg</td>
+                    <td>Control de presión arterial</td>
+                    <td>CardioLab</td>
+                    <td>150</td>
+                    <td>40</td>
+                    <td>2027-01-10</td>
+                    <td>Tabletas</td>
+                    <td>1 tableta diaria</td>
+                    <td><span class="receta-true">true</span></td>
+                </tr>
+                <tr>
+                    <td>MED005</td>
+                    <td>Metformina 850mg</td>
+                    <td>Control de glucosa</td>
+                    <td>DiabeCare</td>
+                    <td>98</td>
+                    <td>75</td>
+                    <td>2026-12-01</td>
+                    <td>Tabletas</td>
+                    <td>1 tableta cada 12 horas</td>
+                    <td><span class="receta-true">true</span></td>
+                </tr>
+                <tr>
+                    <td>MED006</td>
+                    <td>Omeprazol 20mg</td>
+                    <td>Protector gástrico</td>
+                    <td>GastroPlus</td>
+                    <td>65</td>
+                    <td>100</td>
+                    <td>2027-03-18</td>
+                    <td>Cápsulas</td>
+                    <td>1 cápsula diaria en ayunas</td>
+                    <td><span class="receta-false">false</span></td>
+                </tr>
+                <tr>
+                    <td>MED007</td>
+                    <td>Aspirina 100mg</td>
+                    <td>Anticoagulante leve</td>
+                    <td>CardioSalud</td>
+                    <td>42</td>
+                    <td>90</td>
+                    <td>2026-08-22</td>
+                    <td>Tabletas</td>
+                    <td>1 tableta diaria</td>
+                    <td><span class="receta-false">false</span></td>
+                </tr>
+                <tr>
+                    <td>MED008</td>
+                    <td>Insulina NPH</td>
+                    <td>Control de diabetes</td>
+                    <td>LifePharma</td>
+                    <td>350</td>
+                    <td>25</td>
+                    <td>2026-10-05</td>
+                    <td>Frasco Inyectable</td>
+                    <td>Según indicación médica</td>
+                    <td><span class="receta-true">true</span></td>
+                </tr>
+                <tr>
+                    <td>MED009</td>
+                    <td>Salbutamol</td>
+                    <td>Broncodilatador</td>
+                    <td>RespiraLab</td>
+                    <td>180</td>
+                    <td>35</td>
+                    <td>2027-02-14</td>
+                    <td>Inhalador</td>
+                    <td>2 inhalaciones cada 6 horas</td>
+                    <td><span class="receta-true">true</span></td>
+                </tr>
+                <tr>
+                    <td>MED010</td>
+                    <td>Vitamina C 1g</td>
+                    <td>Suplemento vitamínico</td>
+                    <td>NutriSalud</td>
+                    <td>55</td>
+                    <td>110</td>
+                    <td>2027-06-30</td>
+                    <td>Tabletas efervescentes</td>
+                    <td>1 tableta diaria</td>
+                    <td><span class="receta-false">false</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabla de Doctores - Centro Médico Vitalis</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #121212;
+            color: #e0e0e0;
+            padding: 20px;
+            margin: 0;
+        }
+        h2 {
+            color: #ffffff;
+            font-weight: 500;
+            margin-bottom: 15px;
+        }
+        .table-container {
+            overflow-x: auto;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 13px;
+            background-color: #1e1e1e;
+        }
+        th, td {
+            padding: 10px 12px;
+            text-align: left;
+            border-bottom: 1px solid #2d2d2d;
+            vertical-align: top;
+            white-space: nowrap;
+        }
+        th {
+            background-color: #252526;
+            color: #aaa;
+            font-weight: 600;
+        }
+        th span {
+            display: block;
+            font-size: 11px;
+            color: #666;
+            font-weight: normal;
+        }
+        tr:hover {
+            background-color: #2a2a2a;
+        }
+        .json-text {
+            font-family: 'Courier New', Courier, monospace;
+            color: #ce9178;
+            font-size: 12px;
+            margin: 0;
+        }
+        .estatus-activo {
+            color: #4caf50;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Doctores (CENTROMEDICOVITALIS)</h2>
+    
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>_id <span>String</span></th>
+                    <th>nombre <span>String</span></th>
+                    <th>cedula_profesional <span>String</span></th>
+                    <th>especialidad <span>String</span></th>
+                    <th>subespecialidad <span>String</span></th>
+                    <th>años_experiencia <span>Number</span></th>
+                    <th>contacto <span>Object</span></th>
+                    <th>direccion_consultorio <span>Object</span></th>
+                    <th>horario <span>Object</span></th>
+                    <th>salario <span>Number</span></th>
+                    <th>fecha_contratacion <span>String</span></th>
+                    <th>estatus <span>String</span></th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>D002</td>
+                    <td>Dra. Ana Torres</td>
+                    <td>4561237</td>
+                    <td>Pediatría</td>
+                    <td>Neonatología</td>
+                    <td>8</td>
+                    <td><pre class="json-text">{"telefono": "5554445566", "correo": "ana.torres@vitalis.com"}</pre></td>
+                    <td><pre class="json-text">{"consultorio": "105", "piso": 1}</pre></td>
+                    <td><pre class="json-text">{"dias": ["Martes", "Jueves"], "hora": "09:00-14:00"}</pre></td>
+                    <td>38000</td>
+                    <td>2020-07-22</td>
+                    <td><span class="estatus-activo">Activo</span></td>
+                </tr>
+                <tr>
+                    <td>D003</td>
+                    <td>Dr. Jorge Medina</td>
+                    <td>3217894</td>
+                    <td>Medicina General</td>
+                    <td>Atención primaria</td>
+                    <td>15</td>
+                    <td><pre class="json-text">{"telefono": "5552223344", "correo": "jorge.medina@vitalis.com"}</pre></td>
+                    <td><pre class="json-text">{"consultorio": "101", "piso": 1}</pre></td>
+                    <td><pre class="json-text">{"dias": ["Lunes", "Viernes"], "hora": "08:00-16:00"}</pre></td>
+                    <td>40000</td>
+                    <td>2016-05-18</td>
+                    <td><span class="estatus-activo">Activo</span></td>
+                </tr>
+                <tr>
+                    <td>D004</td>
+                    <td>Dra. Laura Gómez</td>
+                    <td>6543217</td>
+                    <td>Dermatología</td>
+                    <td>Dermatología estética</td>
+                    <td>10</td>
+                    <td><pre class="json-text">{"telefono": "5553334455", "correo": "laura.gomez@vitalis.com"}</pre></td>
+                    <td><pre class="json-text">{"consultorio": "202", "piso": 2}</pre></td>
+                    <td><pre class="json-text">{"dias": ["Miércoles", "Viernes"], "hora": "10:00-15:00"}</pre></td>
+                    <td>42000</td>
+                    <td>2019-01-12</td>
+                    <td><span class="estatus-activo">Activo</span></td>
+                </tr>
+                <tr>
+                    <td>D005</td>
+                    <td>Dr. Ricardo León</td>
+                    <td>9876543</td>
+                    <td>Traumatología</td>
+                    <td>Ortopedia</td>
+                    <td>18</td>
+                    <td><pre class="json-text">{"telefono": "5556667788", "correo": "ricardo.leon@vitalis.com"}</pre></td>
+                    <td><pre class="json-text">{"consultorio": "203", "piso": 2}</pre></td>
+                    <td><pre class="json-text">{"dias": ["Martes", "Jueves"], "hora": "09:00-17:00"}</pre></td>
+                    <td>47000</td>
+                    <td>2015-09-30</td>
+                    <td><span class="estatus-activo">Activo</span></td>
+                </tr>
+                <tr>
+                    <td>D006</td>
+                    <td>Dra. Patricia Ruiz</td>
+                    <td>8529637</td>
+                    <td>Ginecología</td>
+                    <td>Obstetricia</td>
+                    <td>14</td>
+                    <td><pre class="json-text">{"telefono": "5557778899", "correo": "patricia.ruiz@vitalis.com"}</pre></td>
+                    <td><pre class="json-text">{"consultorio": "104", "piso": 1}</pre></td>
+                    <td><pre class="json-text">{"dias": ["Lunes", "Miércoles"], "hora": "12:00-18:00"}</pre></td>
+                    <td>44000</td>
+                    <td>2017-04-15</td>
+                    <td><span class="estatus-activo">Activo</span></td>
+                </tr>
+                <tr>
+                    <td>D007</td>
+                    <td>Dr. Andrés Castillo</td>
+                    <td>7412589</td>
+                    <td>Neurología</td>
+                    <td>Neurofisiología</td>
+                    <td>20</td>
+                    <td><pre class="json-text">{"telefono": "5558889900", "correo": "andres.castillo@vitalis.com"}</pre></td>
+                    <td><pre class="json-text">{"consultorio": "301", "piso": 3}</pre></td>
+                    <td><pre class="json-text">{"dias": ["Viernes"], "hora": "08:00-14:00"}</pre></td>
+                    <td>52000</td>
+                    <td>2012-11-05</td>
+                    <td><span class="estatus-activo">Activo</span></td>
+                </tr>
+                <tr>
+                    <td>D008</td>
+                    <td>Dra. Daniela Vargas</td>
+                    <td>1593574</td>
+                    <td>Psicología</td>
+                    <td>Psicología clínica</td>
+                    <td>6</td>
+                    <td><pre class="json-text">{"telefono": "5559990011", "correo": "daniela.vargas@vitalis.com"}</pre></td>
+                    <td><pre class="json-text">{"consultorio": "302", "piso": 3}</pre></td>
+                    <td><pre class="json-text">{"dias": ["Martes", "Jueves"], "hora": "15:00-20:00"}</pre></td>
+                    <td>36000</td>
+                    <td>2021-06-01</td>
+                    <td><span class="estatus-activo">Activo</span></td>
+                </tr>
+                <tr>
+                    <td>D009</td>
+                    <td>Dr. Manuel Ortega</td>
+                    <td>9638527</td>
+                    <td>Oftalmología</td>
+                    <td>Cirugía ocular</td>
+                    <td>11</td>
+                    <td><pre class="json-text">{"telefono": "5554441122", "correo": "manuel.ortega@vitalis.com"}</pre></td>
+                    <td><pre class="json-text">{"consultorio": "204", "piso": 2}</pre></td>
+                    <td><pre class="json-text">{"dias": ["Miércoles"], "hora": "09:00-15:00"}</pre></td>
+                    <td>43000</td>
+                    <td>2019-08-19</td>
+                    <td><span class="estatus-activo">Activo</span></td>
+                </tr>
+                <tr>
+                    <td>D010</td>
+                    <td>Dra. Elena Navarro</td>
+                    <td>3571598</td>
+                    <td>Endocrinología</td>
+                    <td>Diabetología</td>
+                    <td>9</td>
+                    <td><pre class="json-text">{"telefono": "5552221100", "correo": "elena.navarro@vitalis.com"}</pre></td>
+                    <td><pre class="json-text">{"consultorio": "303", "piso": 3}</pre></td>
+                    <td><pre class="json-text">{"dias": ["Lunes", "Viernes"], "hora": "10:00-16:00"}</pre></td>
+                    <td>41000</td>
+                    <td>2020-02-10</td>
+                    <td><span class="estatus-activo">Activo</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</body>
+</html>

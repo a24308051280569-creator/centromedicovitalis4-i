@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabla de Enfermería - Centro Médico Vitalis</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #121212;
+            color: #e0e0e0;
+            padding: 20px;
+            margin: 0;
+        }
+        h2 {
+            color: #ffffff;
+            font-weight: 500;
+            margin-bottom: 15px;
+        }
+        .table-container {
+            overflow-x: auto;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 13px;
+            background-color: #1e1e1e;
+        }
+        th, td {
+            padding: 10px 12px;
+            text-align: left;
+            border-bottom: 1px solid #2d2d2d;
+            vertical-align: middle;
+            white-space: nowrap;
+        }
+        th {
+            background-color: #252526;
+            color: #aaa;
+            font-weight: 600;
+        }
+        th span {
+            display: block;
+            font-size: 11px;
+            color: #666;
+            font-weight: normal;
+        }
+        tr:hover {
+            background-color: #2a2a2a;
+        }
+        /* Color distintivo para los turnos */
+        .turno-matutino { color: #ffeb3b; }
+        .turno-vespertino { color: #ff9800; }
+        .turno-nocturno { color: #2196f3; }
+    </style>
+</head>
+<body>
+
+    <h2>Enfermería / Personal (CENTROMEDICOVITALIS)</h2>
+    
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>_id <span>String</span></th>
+                    <th>nombre <span>String</span></th>
+                    <th>edad <span>Number</span></th>
+                    <th>sexo <span>String</span></th>
+                    <th>telefono <span>String</span></th>
+                    <th>correo <span>String</span></th>
+                    <th>turno <span>String</span></th>
+                    <th>area_asignada <span>String</span></th>
+                    <th>años_experiencia <span>Number</span></th>
+                    <th>nivel_estudios <span>String</span></th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>E002</td>
+                    <td>Carlos Gómez</td>
+                    <td>29</td>
+                    <td>Masculino</td>
+                    <td>5552345678</td>
+                    <td>carlos.gomez@saludintegral.com</td>
+                    <td><span class="turno-vespertino">Vespertino</span></td>
+                    <td>Consultorios</td>
+                    <td>5</td>
+                    <td>Licenciatura en Enfermería</td>
+                </tr>
+                <tr>
+                    <td>E003</td>
+                    <td>María López</td>
+                    <td>35</td>
+                    <td>No Binario</td>
+                    <td>5553456789</td>
+                    <td>maria.lopez@saludintegral.com</td>
+                    <td><span class="turno-nocturno">Nocturno</span></td>
+                    <td>Hospitalización</td>
+                    <td>10</td>
+                    <td>Especialidad en Enfermería</td>
+                </tr>
+                <tr>
+                    <td>E004</td>
+                    <td>Jorge Ramírez</td>
+                    <td>40</td>
+                    <td>Masculino</td>
+                    <td>5554567877</td>
+                    <td>jorge.ramirez@saludintegral.com</td>
+                    <td><span class="turno-matutino">Matutino</span></td>
+                    <td>Quirófano</td>
+                    <td>15</td>
+                    <td>Licenciatura en Enfermería</td>
+                </tr>
+                <tr>
+                    <td>E005</td>
+                    <td>Ana Torres</td>
+                    <td>30</td>
+                    <td>Femenino</td>
+                    <td>5555678901</td>
+                    <td>ana.torres@saludintegral.com</td>
+                    <td><span class="turno-vespertino">Vespertino</span></td>
+                    <td>urgencias</td>
+                    <td>6</td>
+                    <td>Licenciatura en Enfermería</td>
+                </tr>
+                <tr>
+                    <td>E006</td>
+                    <td>Ricardo Hernández</td>
+                    <td>29</td>
+                    <td>Masculino</td>
+                    <td>5556789012</td>
+                    <td>ricardo.hernandez@saludintegral.com</td>
+                    <td><span class="turno-nocturno">Nocturno</span></td>
+                    <td>Urgencias</td>
+                    <td>5</td>
+                    <td>Licenciatura en Enfermería</td>
+                </tr>
+                <tr>
+                    <td>E007</td>
+                    <td>Fernanda Castillo</td>
+                    <td>33</td>
+                    <td>Femenino</td>
+                    <td>5557890123</td>
+                    <td>fernanda.castillo@saludintegral.com</td>
+                    <td><span class="turno-matutino">Matutino</span></td>
+                    <td>Cardiología</td>
+                    <td>9</td>
+                    <td>Especialidad en Enfermería C.</td>
+                </tr>
+                <tr>
+                    <td>E008</td>
+                    <td>Luis Navarro</td>
+                    <td>37</td>
+                    <td>Masculino</td>
+                    <td>5558901234</td>
+                    <td>luis.navarro@saludintegral.com</td>
+                    <td><span class="turno-vespertino">Vespertino</span></td>
+                    <td>Hospitalización</td>
+                    <td>12</td>
+                    <td>Licenciatura en Enfermería</td>
+                </tr>
+                <tr>
+                    <td>E009</td>
+                    <td>Daniela Cruz</td>
+                    <td>26</td>
+                    <td>Femenino</td>
+                    <td>5559012345</td>
+                    <td>daniela.cruz@saludintegral.com</td>
+                    <td><span class="turno-nocturno">Nocturno</span></td>
+                    <td>Pediatría</td>
+                    <td>3</td>
+                    <td>Licenciatura en Enfermería</td>
+                </tr>
+                <tr>
+                    <td>E010</td>
+                    <td>Miguel Ortega</td>
+                    <td>42</td>
+                    <td>Masculino</td>
+                    <td>5550123456</td>
+                    <td>miguel.ortega@saludintegral.com</td>
+                    <td><span class="turno-matutino">Matutino</span></td>
+                    <td>Quirófano</td>
+                    <td>18</td>
+                    <td>Maestría en Administración H.</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</body>
+</html>
